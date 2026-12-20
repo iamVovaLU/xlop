@@ -1,0 +1,27 @@
+[project]
+name = "xlop"
+version = "0.1.0"
+description = "An offline, modular music player"
+readme = "README.md"
+authors = [
+    { name = "VovaLU", email = "vova1525@foxmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "httpx>=0.28.1",
+    "loguru>=0.8.0",
+    "miniaudio>=1.71",
+    "msgpack>=1.2.4",
+    "pyglet>=2.1.19",
+    "tinytag>=2.3.2",
+    "tomlkit>=0.15.3",
+    "xxhash>=4.0.2",
+]
+
+[project.scripts]
+xlop = "xlop.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
